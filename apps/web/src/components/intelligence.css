@@ -1,0 +1,33 @@
+.modal.copilot-drawer {
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(100%, 34rem);
+  max-width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  border-radius: 1rem 0 0 1rem;
+}
+.copilot-workflows,.node-chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.copilot-workflows .button[aria-pressed="true"] { border-color: #75dfcb; color: #a8f2e1; background: #183733; }
+.copilot-form,.copilot-result,.search-results { display: grid; gap: .75rem; margin-top: 1rem; }
+.copilot-form > button { justify-self: start; }
+.copilot-form textarea { padding: .65rem; resize: vertical; min-height: 5rem; border-radius: .6rem; border: 1px solid #455c71; background: #0f1927; }
+.copilot-selection,.node-chip,.copilot-result header { display: flex; align-items: center; gap: .45rem; }
+.copilot-result { padding: .85rem; background: #172433; border: 1px solid #3c5167; border-radius: .7rem; overflow-wrap: anywhere; }
+.copilot-result header { justify-content: space-between; }
+.copilot-result h3 { font-weight: 650; }
+.copilot-result ul,.ai-history ul { list-style: disc; padding-left: 1.25rem; }
+.copilot-result li,.copilot-result p { white-space: pre-wrap; }
+.ai-task,.ai-preview { display: grid; gap: .45rem; padding: .65rem; background: #101e2b; border: 1px solid #3c5167; border-radius: .5rem; }
+.ai-task small { color: #bcd3ed; }
+.node-chip { display: inline-flex; max-width: 100%; text-align: left; overflow-wrap: anywhere; padding: .15rem .4rem; border-radius: .35rem; background: #273b4d; color: #a1f1db; font: 11px/1.4 monospace; }
+.ai-history,.index-button { margin-top: .85rem; }
+.search-results ul { display: grid; gap: .4rem; }
+.search-results li > button { display: grid; gap: .25rem; grid-template-columns: 1fr auto; width: 100%; text-align: left; padding: .6rem; border: 1px solid #33475d; background: #152536; border-radius: .5rem; }
+.search-results li > button:hover { border-color: #75dfcb; }
+.search-results button > span { grid-column: 1; }
+.search-results button > svg { grid-area: 1 / 2; }
+.search-results button small { margin-left: .5rem; color: #9cb7d1; }
+.canvas-focus-pulse { position: absolute; z-index: 10; pointer-events: none; border: 3px solid #91fce2; border-radius: .65rem; animation: canvas-focus 800ms ease-out 2; }
+@keyframes canvas-focus { from { box-shadow: 0 0 0 1px #91fce2; } to { box-shadow: 0 0 0 22px #91fce200; } }
+@media (prefers-reduced-motion: reduce) { .canvas-focus-pulse { animation: none; } }

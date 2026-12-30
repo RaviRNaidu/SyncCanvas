@@ -1,0 +1,35 @@
+.modal.snapshots-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(100%, 30rem);
+  max-width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  border-radius: 1rem 0 0 1rem;
+  overflow-y: auto;
+  animation: snapshot-slide 160ms ease-out;
+}
+@keyframes snapshot-slide { from { translate: 100% 0; } }
+@media (prefers-reduced-motion: reduce) { .modal.snapshots-drawer { animation: none; } }
+.checkpoint-form { display: grid; gap: .5rem; }
+.checkpoint-form > div, .snapshot-row-title, .snapshot-counts { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; }
+.checkpoint-form input { flex: 1; min-width: 12rem; }
+.snapshot-timeline { display: grid; gap: .75rem; margin-top: 1rem; }
+.snapshot-timeline li { display: grid; gap: .5rem; border: 1px solid var(--line); border-radius: .75rem; padding: .85rem; background: #172331; }
+.snapshot-row-title h3 { font-weight: 650; overflow-wrap: anywhere; }
+.snapshot-kind, .snapshot-delta {
+  padding: .2rem .5rem;
+  border-radius: .5rem;
+  font-size: .75rem;
+  background: #273950;
+  color: #d3e3fb;
+}
+.snapshot-kind.manual, .snapshot-feedback { color: #9af1d3; }
+.snapshot-kind.pre_restore { color: #f8d79e; }
+.snapshot-counts, .snapshot-timeline .muted { font-size: .8rem; }
+.snapshot-baseline { display: grid; gap: .4rem; }
+.snapshot-diff { display: grid; gap: .7rem; margin-top: .75rem; max-height: 50vh; overflow: auto; }
+.snapshot-diff h3 { font-weight: 650; }
+.snapshot-diff h3 span { color: #a8c0d5; margin-left: .3rem; }
+.snapshot-diff ul { list-style: disc; padding-left: 1.4rem; overflow-wrap: anywhere; }

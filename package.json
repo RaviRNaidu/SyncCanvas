@@ -1,0 +1,26 @@
+{
+  "name": "synccanvas",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": ["packages/shared", "apps/api", "apps/realtime", "apps/web"],
+  "scripts": {
+    "dev": "npm run build -w @synccanvas/shared && concurrently --kill-others-on-fail --names shared,api,web \"npm run dev -w @synccanvas/shared\" \"npm run dev -w @synccanvas/api\" \"npm run dev -w @synccanvas/web\"",
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run build -w @synccanvas/shared && npm run build -w @synccanvas/api && npm run typecheck --workspaces && tsc -p scripts/tsconfig.json",
+    "test": "npm run build -w @synccanvas/shared && npm run build -w @synccanvas/api && npm run test --workspaces --if-present",
+    "db:migrate": "npm run db:migrate -w @synccanvas/api",
+    "test:convergence": "npm run build -w @synccanvas/shared && tsx scripts/test-convergence.ts",
+    "bench:stress": "npm run build -w @synccanvas/shared && tsx scripts/seed-stress-board.ts"
+  },
+  "devDependencies": {
+    "@hocuspocus/provider": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "concurrently": "^9.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "~5.9.3",
+    "yjs": "13.6.33"
+  }
+}

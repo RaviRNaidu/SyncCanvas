@@ -1,0 +1,35 @@
+.board-canvas { height: max(410px, calc(100dvh - 220px)); position: relative; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #101822; }
+.board-canvas .react-flow.dark { --xy-background-color: #101822; --xy-background-pattern-dots-color: #425264; --xy-controls-button-background-color: #1c2939; --xy-controls-button-color: #e5efff; }
+.canvas-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 3px; padding: 5px; max-width: calc(100vw - 100px); border-radius: 10px; border: 1px solid #354555; background: #15202ef5; box-shadow: 0 5px 20px #0004; }
+.canvas-tools button, .primitive button, .primitive select { font-size: 12px; }
+.canvas-tools button { display: inline-flex; align-items: center; gap: 5px; padding: 6px; border-radius: 5px; text-transform: capitalize; }
+.canvas-tools button svg { width: 16px; height: 16px; }
+.canvas-tools button:hover:not(:disabled), .canvas-tools [aria-pressed=true] { background: #294438; color: #b7f7df; }
+.save-status { color: #8ce0c8; padding: 0 5px; font-size: 12px; }
+.latency { position: relative; }
+.latency output { position: absolute; right: 0; top: 110%; min-width: 220px; border: 1px solid #415066; border-radius: 7px; padding: 10px; background: #101922; font: 12px/1.7 monospace; }
+.primitive { height: 100%; width: 100%; display: flex; flex-direction: column; gap: 5px; padding: 12px; background: #1d2c3c; border: 1px solid #506582; border-radius: 10px; color: #eef4fa; }
+.react-flow__node.selected > .primitive { outline: 2px solid #7de3c9; outline-offset: 2px; }
+.primitive-head, .sticky-footer { display: flex; align-items: center; justify-content: space-between; gap: 5px; }
+.primitive-head { min-height: 21px; text-transform: uppercase; letter-spacing: .1em; font: 600 10px/1.1 monospace; }
+.primitive-head select, .primitive-head button { width: auto; min-height: 20px; padding: 2px 4px; border-radius: 3px; background: #131d29; color: #cbd8e5; letter-spacing: normal; }
+.primitive input, .primitive textarea, .edge-caption input { color: inherit; background: transparent; border: none; min-width: 0; width: 100%; }
+.primitive .node-title { font: 650 16px/1.3 system-ui; }
+.primitive .node-body, .primitive .markdown { flex: 1; resize: none; overflow: auto; font-size: 13px; line-height: 1.5; }
+.sticky-footer input { font-size: 11px; }
+.primitive .swatch { width: 14px; height: 14px; flex: 0 0 auto; border-radius: 50%; border: 1px solid #434957; }
+.primitive-sticky { color: #272b33; border-color: #292e39; border-radius: 3px 3px 16px 3px; }
+.primitive-frame { border: 2px dashed #457d76; background: #16342f55; }
+.primitive-frame .node-title { width: min(100%, 220px); }
+.primitive-doc { border-top: 3px solid #a5a0ef; }
+.primitive-diagram.shape-rectangle { border-radius: 2px; }
+.primitive-diagram.shape-diamond { background: transparent; border: none; justify-content: center; padding: 25px 35px; }
+.shape-diamond::before { content: ""; position: absolute; inset: 0; background: #344860; clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%); z-index: -1; }
+.primitive .react-flow__handle { width: 9px; height: 9px; background: #9adccf; border: 1px solid #254953; }
+.markdown h1,.markdown h2,.markdown h3 { font-weight: bold; font-size: 1.12em; }
+.markdown ul,.markdown ol { padding-left: 1.2em; list-style: revert; }
+.markdown a { color: #98dcd0; text-decoration: underline; }
+.markdown pre { overflow: auto; }
+.edge-caption { pointer-events: all; position: absolute; background: #172736; border: 1px solid #42536b; border-radius: 5px; padding: 2px 6px; }
+.edge-caption input { width: 80px; font-size: 11px; text-align: center; }
+.edge-caption select { width: auto; font-size: 10px; min-height: 0; padding: 2px; }

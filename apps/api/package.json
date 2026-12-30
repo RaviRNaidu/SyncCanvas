@@ -1,0 +1,37 @@
+{
+  "name": "@synccanvas/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./session": { "types": "./dist/session.d.ts", "default": "./dist/session.js" },
+    "./db": { "types": "./dist/db/pool.d.ts", "default": "./dist/db/pool.js" },
+    "./snapshot-store": { "types": "./dist/snapshot-store.d.ts", "default": "./dist/snapshot-store.js" },
+    "./board-access": {
+      "types": "./dist/board-access.d.ts",
+      "default": "./dist/board-access.js"
+    }
+  },
+  "scripts": {
+    "dev": "node --watch --import tsx src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/api.test.ts test/ai.test.ts",
+    "db:migrate": "tsx src/db/migrate.ts"
+  },
+  "dependencies": {
+    "@synccanvas/shared": "0.1.0",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.0.0",
+    "ioredis": "^5.0.0",
+    "jose": "^6.3.1",
+    "pg": "^8.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/pg": "^8.0.0",
+    "yjs": "13.6.33"
+  }
+}

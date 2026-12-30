@@ -1,0 +1,17 @@
+**
+!package*.json
+!tsconfig.base.json
+!packages/
+!packages/shared/
+!apps/
+!apps/api/
+!apps/realtime/
+!apps/web/
+!**/package.json
+!**/tsconfig.json
+!apps/api/src/**
+!apps/realtime/src/**
+!packages/shared/src/**
+**/node_modules
+**/dist
+**/.env*

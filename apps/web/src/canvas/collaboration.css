@@ -1,0 +1,25 @@
+.collaboration-header,.peer-stack,.threads header,.threads footer,.threads form button,.thread-pin { display:flex;align-items:center;gap:7px }
+.collaboration-header {flex-wrap:wrap}
+.connection-pill,.offline-switch {font-size:12px;border-radius:16px;padding:4px 9px;border:1px solid #455264;background:#233041;color:#d8e5fa}
+.connection-pill.synced {color:#adf1d9;border-color:#3a6a5b;background:#17342f}
+.connection-pill.offline,.connection-pill.denied {color:#f3ce98;background:#332b22}
+.peer-stack {gap:0;padding-left:4px}
+.peer-stack:empty {display:none}
+.peer-stack span {display:grid;place-items:center;width:27px;height:27px;background:#253748;color:white;margin-left:-4px;border:2px solid;border-radius:50%;font-size:12px}
+.peer-layer,.peer-outline,.peer-cursor {position:absolute;pointer-events:none;top:0;left:0}
+.peer-layer {z-index:8}
+.peer-cursor {transition:transform 40ms linear;display:flex;align-items:flex-start}
+.peer-cursor span,.peer-outline small {white-space:nowrap;border-radius:5px;font:600 11px/1.5 system-ui;padding:2px 5px}
+.peer-cursor span {margin-top:14px;color:white;text-shadow:0 1px 3px #101820}
+.peer-outline {outline:2px solid currentColor;outline-offset:4px;border-radius:8px}
+.peer-outline small {position:absolute;bottom:100%;left:0;background:#172333;margin-bottom:5px}
+.thread-pin {position:absolute;pointer-events:auto;z-index:9;color:#102a2b;background:#a3e6dd;border:1px solid #356d63;border-radius:14px;padding:4px 7px;font:600 11px system-ui}
+.threads {position:absolute;z-index:12;right:10px;top:58px;bottom:10px;width:min(315px,85%);display:flex;flex-direction:column;gap:10px;padding:14px;background:#152231fa;border:1px solid #42556c;border-radius:12px;box-shadow:0 10px 40px #0005;pointer-events:auto}
+.threads header {justify-content:space-between}.threads h2 {font-size:16px;font-weight:650}
+.thread-list {min-height:0;flex:1;overflow:auto}
+.thread {padding:10px 0;border-bottom:1px solid #374b5e}.thread.focused {border-left:2px solid #8ae4cf;padding-left:8px}
+.threads small {color:#a4b6c8;font-size:11px}.thread-message {padding:4px 0}.thread-message + .thread-message {padding-left:12px;border-left:1px solid #526e86}
+.thread-message strong,.threads label {font-size:12px}.thread-message p {white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+.threads button {color:#aceadb;font-size:12px;padding:3px}.threads form {display:grid;gap:5px}
+.threads textarea {min-height:50px;background:#101d2b;color:#eff6ff;border:1px solid #50627a;border-radius:6px;resize:vertical;padding:6px}
+.threads button:disabled {opacity:.5}
